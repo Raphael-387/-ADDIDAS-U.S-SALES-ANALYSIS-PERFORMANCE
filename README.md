@@ -25,7 +25,6 @@ The project aims to answer the following business questions:
 
 - Microsoft Excel
 - Power Query
-- Power BI
 - DAX
 
 ## Dataset Information
